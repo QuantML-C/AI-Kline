@@ -2,7 +2,7 @@
 
 ## Overview
 
-[FinancialReports.eu](https://financialreports.eu) provides API access to **14M+ regulatory filings** from 35 official sources across 30+ countries. It adds fundamental filing data to complement AI-Kline's technical analysis — and since both support MCP, integration is straightforward.
+[FinancialReports.eu](https://financialreports.eu) provides API access to **14M+ filings** from data sources across 30+ countries. It adds fundamental filing data to complement AI-Kline's technical analysis — and since both support MCP, integration is straightforward.
 
 ## Why This Fits AI-Kline
 
@@ -11,14 +11,14 @@ AI-Kline provides technical analysis with MCP support. FinancialReports.eu adds:
 - **Fundamental filing data** — annual reports, financial statements, ESG disclosures, M&A announcements
 - **MCP-compatible** — FinancialReports.eu has its own [MCP server](https://financialreports.eu), pairing naturally with AI-Kline's MCP interface
 - **Markdown endpoint** — `GET /filings/{id}/markdown/` for LLM-ready text analysis
-- **Global coverage** — 35 regulators, 30+ countries, 33,000+ companies
+- **Global coverage** — 30+ countries, 33,000+ companies
 - **Filing event dates** — usable as signals alongside technical indicators
 
 ## Integration Approaches
 
 ### 1. MCP Server Companion
 
-Run FinancialReports.eu's MCP server alongside AI-Kline, giving AI assistants access to both technical charts and regulatory filings.
+Run FinancialReports.eu's MCP server alongside AI-Kline, giving AI assistants access to both technical charts and filings.
 
 ### 2. Filing Data API
 
@@ -72,13 +72,13 @@ filings = filings_list.sync(client=client, company_isin="US5949181045", categori
 | **Rate Limiting** | Burst limit + monthly quota |
 | **Companies** | 33,230+ |
 | **Total Filings** | 14,135,359+ |
-| **Sources** | 35 official regulators |
+| **Coverage** | 30+ countries |
 
 ## Complementary Value
 
 | AI-Kline (current) | + FinancialReports.eu |
 |---|---|
-| Technical analysis / charts | Regulatory filing documents |
+| Technical analysis / charts | Filing documents |
 | Price-based signals | Filing event dates as signals |
 | MCP interface | MCP server for filings |
 | — | Annual report text (Markdown) |
